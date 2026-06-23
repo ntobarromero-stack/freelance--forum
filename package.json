@@ -1,0 +1,21 @@
+{
+  "name": "freelance--forum",
+  "version": "1.0.0",
+  "description": "![Example website with a table of freelancers and a calculated average hourly rate](example.png)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ntobarromero-stack/freelance--forum.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ntobarromero-stack/freelance--forum/issues"
+  },
+  "homepage": "https://github.com/ntobarromero-stack/freelance--forum#readme"
+}
